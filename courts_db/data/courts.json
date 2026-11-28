@@ -67809,7 +67809,7 @@
         "citation_string": "Regl. Rail Reorg. Act",
         "dates": [
             {
-                "end": null,
+                "end": "1997-01-16",
                 "start": "1973-01-01"
             }
         ],
@@ -67820,7 +67820,7 @@
         "level": "trial",
         "location": "Washington D.C.",
         "name": "Special Court Regional Rail Reorganization Act of 1973",
-        "notes": "See: ",
+        "notes": "Abolished January 17, 1997. Pub. L. 104-317, § 605, 110 Stat. 3858; 45 U.S.C. § 719(b)(2). Jurisdiction transferred to the U.S. District Court for the District of Columbia.",
         "regex": [
             "Special Court Regional Rail Reorganization Act of 1973",
             "Special Court Regional Rail Reorganization Act",
