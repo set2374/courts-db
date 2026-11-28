@@ -68459,22 +68459,25 @@
         "active": true,
         "case_types": [],
         "citation_string": "",
+        "court_url": "https://www.atrc.uscourts.gov/",
         "dates": [
             {
                 "end": null,
-                "start": "1996-01-01"
+                "start": "1996-04-24"
             }
         ],
         "examples": [
-            "Alien Terrorist Removal Court"
+            "Alien Terrorist Removal Court",
+            "United States Alien Terrorist Removal Court"
         ],
         "id": "atrc",
         "level": "ljc",
         "location": "Washington D.C.",
-        "name": "Alien Terrorist Removal Court",
-        "name_abbreviation": "U.S. Foreign Intel. Surveil. Ct.",
-        "notes": "See: https://en.wikipedia.org/wiki/United_States_Alien_Terrorist_Removal_Court",
-        "regex": [],
+        "name": "United States Alien Terrorist Removal Court",
+        "notes": "Established by Pub. L. 104-132, § 401(a), 110 Stat. 1258; 8 U.S.C. § 1532.",
+        "regex": [
+            "Alien Terrorist Removal Court"
+        ],
         "system": "federal",
         "type": "special"
     },
