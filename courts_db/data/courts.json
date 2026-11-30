@@ -62113,6 +62113,54 @@
     },
     {
         "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.courts.ri.gov/Courts/TrafficTribunal/Pages/default.aspx",
+        "dates": [
+            {
+                "end": null,
+                "start": "1999-07-01"
+            }
+        ],
+        "examples": [],
+        "id": "ritrib",
+        "level": "",
+        "location": "Rhode Island",
+        "name": "Rhode Island Traffic Tribunal",
+        "notes": "Created July 1, 1999 under the Rhode Island Traffic Safety and Accountability Act of 1999, P.L. 1999 ch. 218.",
+        "regex": [
+            "Rhode Island Traffic Tribunal(,? Appeals Panel)?",
+            "Traffic Tribunal of (the State of )?Rhode Island",
+            "State of Rhode Island,? Traffic Tribunal(,? Appeals Panel)?"
+        ],
+        "system": "state",
+        "type": "special"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.courts.ri.gov/Courts/workerscompensationcourt/Pages/Jurisdiction%20and%20Overview.aspx",
+        "dates": [
+            {
+                "end": null,
+                "start": "1990-07-11"
+            }
+        ],
+        "examples": [],
+        "id": "riwcc",
+        "level": "",
+        "location": "Rhode Island",
+        "name": "Rhode Island Workers' Compensation Court",
+        "notes": "Replaced the Workers' Compensation Commission under P.L. 1990 ch. 332 art. I section 1.",
+        "regex": [
+            "Rhode Island Workers['’]? Compensation Court(,? Appellate Division)?",
+            "Workers['’]? Compensation Court of (the State of )?Rhode Island",
+            "State of Rhode Island,? Workers['’]? Compensation Court(,? Appellate Division)?"
+        ],
+        "system": "state",
+        "type": "special"
+    },
+    {
+        "case_types": [],
         "citation_string": "R.I.",
         "court_url": "http://www.courts.ri.gov/courts/supremecourt/default.aspx",
         "dates": [

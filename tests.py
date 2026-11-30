@@ -46,6 +46,18 @@ class DataTest(CourtsDBTestCase):
             ["rid"],
         )
 
+    def test_rhode_island_specialized_courts(self):
+        for court_id, label, effective in (
+            ("ritrib", "Rhode Island Traffic Tribunal, Appeals Panel", "1999-07-01"),
+            ("riwcc", "Rhode Island Workers’ Compensation Court, Appellate Division", "1990-07-11"),
+        ):
+            with self.subTest(court_id=court_id):
+                (court,) = find_court_by_id(court_id)
+                self.assertEqual(court["system"], "state")
+                self.assertEqual(court["type"], "special")
+                self.assertEqual(court["dates"], [{"start": effective, "end": None}])
+                self.assertEqual(find_court(label), [court_id])
+
     def test_restructured_state_courts_have_historical_end_dates(self):
         """Renamed or consolidated courts must not remain active forever."""
         expected_end_dates = {
