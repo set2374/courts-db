@@ -25,6 +25,27 @@ class CourtsDBTestCase(TestCase):
 class DataTest(CourtsDBTestCase):
     """Data tests are used to confirm our data set is functional."""
 
+    def test_rhode_island_state_district_court(self):
+        """The statewide trial court resolves independently of federal court."""
+        (court,) = find_court_by_id("ridistct")
+        self.assertEqual(court["system"], "state")
+        self.assertEqual(court["type"], "trial")
+        self.assertEqual(court["dates"], [{"start": "1969-09-15", "end": None}])
+        for label in (
+            "Rhode Island District Court",
+            "District Court of the State of Rhode Island",
+            "Rhode Island District Court, Sixth Division",
+        ):
+            with self.subTest(label=label):
+                self.assertEqual(find_court(label), ["ridistct"])
+        self.assertEqual(
+            find_court(
+                "United States District Court for the District of Rhode Island",
+                bankruptcy=False,
+            ),
+            ["rid"],
+        )
+
     def test_restructured_state_courts_have_historical_end_dates(self):
         """Renamed or consolidated courts must not remain active forever."""
         expected_end_dates = {

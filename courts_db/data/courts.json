@@ -62063,6 +62063,31 @@
     },
     {
         "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.courts.ri.gov/courts/districtcourt/Pages/default.aspx",
+        "dates": [
+            {
+                "end": null,
+                "start": "1969-09-15"
+            }
+        ],
+        "examples": [],
+        "id": "ridistct",
+        "level": "trial",
+        "location": "Rhode Island",
+        "name": "Rhode Island District Court",
+        "notes": "Established by P.L. 1969 ch. 239 section 4, effective September 15, 1969 (Atlantic Paint & Coatings, Inc. v. Conti, 381 A.2d 1034 (R.I. 1977)).",
+        "regex": [
+            "Rhode Island District Court",
+            "District Court of (the State of )?Rhode Island",
+            "Rhode Island District Court,? (Second|Third|Fourth|Sixth) Division",
+            "District Court,? (Second|Third|Fourth|Sixth) Division,? Rhode Island"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
         "citation_string": "Sup. Ct. R.I.",
         "court_url": "https://www.courts.ri.gov/Courts/SuperiorCourt/Pages/default.aspx",
         "dates": [
