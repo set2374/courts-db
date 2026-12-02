@@ -74,6 +74,20 @@ class DataTest(CourtsDBTestCase):
             [{"start": "1838-07-07", "end": "1863-03-02"}],
         )
 
+    def test_maryland_frederick_circuit_court(self):
+        (court,) = find_court_by_id("mdcirctctfred")
+        self.assertEqual(court["location"], "Maryland")
+        self.assertEqual(court["parent"], "mdcirctct")
+        self.assertEqual(court["type"], "trial")
+        self.assertEqual(court["dates"], [{"start": "1851-07-04", "end": None}])
+        self.assertEqual(
+            find_court("Circuit Court for Frederick County, Maryland"),
+            ["mdcirctctfred"],
+        )
+        self.assertIn(
+            "vaccfrederick", find_court("Frederick County Circuit Court", location="Virginia")
+        )
+
     def test_unicode_handling(self):
         """Do we handle regex matching with accents or other non-ascii?"""
         sample_text = "Tribunal Dé Apelaciones De Puerto Rico"

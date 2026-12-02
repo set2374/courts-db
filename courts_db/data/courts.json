@@ -17575,6 +17575,28 @@
         "dates": [
             {
                 "end": null,
+                "start": "1851-07-04"
+            }
+        ],
+        "examples": [],
+        "id": "mdcirctctfred",
+        "level": "gjc",
+        "location": "Maryland",
+        "name": "Circuit Court for Frederick County, Maryland",
+        "parent": "mdcirctct",
+        "regex": [
+            "Circuit Court (for|of) Frederick County,? (Maryland|Md\\.?)$$",
+            "Frederick County Circuit Court,? (Maryland|Md\\.?)$$"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "dates": [
+            {
+                "end": null,
                 "start": null
             }
         ],
