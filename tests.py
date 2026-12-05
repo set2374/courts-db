@@ -25,6 +25,13 @@ class CourtsDBTestCase(TestCase):
 class DataTest(CourtsDBTestCase):
     """Data tests are used to confirm our data set is functional."""
 
+    def test_utah_business_and_chancery_court(self):
+        (court,) = find_court_by_id("utahbizct")
+        self.assertEqual(court["system"], "state")
+        self.assertEqual(court["location"], "Utah")
+        self.assertEqual(court["type"], "trial")
+        self.assertEqual(court["dates"], [{"start": "2024-10-01", "end": None}])
+
     def test_rhode_island_state_district_court(self):
         """The statewide trial court resolves independently of federal court."""
         (court,) = find_court_by_id("ridistct")

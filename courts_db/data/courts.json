@@ -64269,6 +64269,27 @@
     },
     {
         "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.utcourts.gov/en/courts/court-types/bcc.html",
+        "dates": [
+            {
+                "end": null,
+                "start": "2024-10-01"
+            }
+        ],
+        "examples": [],
+        "id": "utahbizct",
+        "level": "ljc",
+        "location": "Utah",
+        "name": "Utah Business and Chancery Court",
+        "regex": [
+            "Utah Business and Chancery Court"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
         "citation_string": "Utah Ct. App.",
         "court_url": "http://www.utcourts.gov/courts/appell/",
         "dates": [
