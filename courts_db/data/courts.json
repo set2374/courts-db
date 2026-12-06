@@ -67831,7 +67831,7 @@
         "citation_string": "Regl. Rail Reorg. Act",
         "dates": [
             {
-                "end": null,
+                "end": "1997-01-16",
                 "start": "1973-01-01"
             }
         ],
@@ -67842,7 +67842,7 @@
         "level": "trial",
         "location": "Washington D.C.",
         "name": "Special Court Regional Rail Reorganization Act of 1973",
-        "notes": "See: ",
+        "notes": "Abolished effective January 17, 1997, under 45 U.S.C. § 719(b)(2). Pending matters transferred to the U.S. District Court for the District of Columbia.",
         "regex": [
             "Special Court Regional Rail Reorganization Act of 1973",
             "Special Court Regional Rail Reorganization Act",
@@ -69197,14 +69197,14 @@
         "type": "special"
     },
     {
-        "active": false,
+        "active": true,
         "case_types": [],
         "citation_string": "M.C.",
-        "court_url": "",
+        "court_url": "https://www.mc.mil/About-Us/USCMCR-Information",
         "dates": [
             {
                 "end": null,
-                "start": null
+                "start": "2006-10-17"
             }
         ],
         "examples": [

@@ -88,6 +88,18 @@ class DataTest(CourtsDBTestCase):
             "vaccfrederick", find_court("Frederick County Circuit Court", location="Virginia")
         )
 
+    def test_federal_special_court_lifecycles(self):
+        by_id = {court["id"]: court for court in self.courts}
+        railroad = by_id["reglrailreorgct"]
+        self.assertEqual(railroad["dates"][0]["end"], "1997-01-16")
+        self.assertNotIn("mc", find_court(court_str=railroad["name"]))
+        military_review = by_id["mc"]
+        self.assertEqual(
+            military_review["dates"], [{"start": "2006-10-17", "end": None}]
+        )
+        self.assertTrue(military_review["active"])
+        self.assertIn("mc", find_court(court_str=military_review["name"]))
+
     def test_unicode_handling(self):
         """Do we handle regex matching with accents or other non-ascii?"""
         sample_text = "Tribunal Dé Apelaciones De Puerto Rico"
