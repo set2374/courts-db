@@ -9509,6 +9509,32 @@
         "type": "trial"
     },
     {
+        "citation_string": "Fulton Cty. State Ct.",
+        "court_url": "https://fultonstate.org/",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "State Court of Fulton County"
+        ],
+        "id": "gastctfulton",
+        "jurisdiction": "G.A.",
+        "level": "ljc",
+        "location": "Georgia",
+        "name": "State Court of Fulton County, Georgia",
+        "name_abbreviation": null,
+        "parent": "gastct",
+        "regex": [
+            "State Court of Fulton County",
+            "Fulton County State Court"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
         "case_types": [],
         "citation_string": "",
         "dates": [
@@ -9530,6 +9556,32 @@
         "name_abbreviation": null,
         "regex": [
             "Georgia Superior Courts"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "citation_string": "Fulton Cty. Super. Ct.",
+        "court_url": "https://fultonsuperiorcourtga.gov/",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Superior Court of Fulton County"
+        ],
+        "id": "gasuperctfulton",
+        "jurisdiction": "G.A.",
+        "level": "gjc",
+        "location": "Georgia",
+        "name": "Superior Court of Fulton County, Georgia",
+        "name_abbreviation": null,
+        "parent": "gasuperct",
+        "regex": [
+            "Superior Court of Fulton County",
+            "Fulton County Superior Court"
         ],
         "system": "state",
         "type": "trial"

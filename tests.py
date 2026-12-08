@@ -25,6 +25,28 @@ class CourtsDBTestCase(TestCase):
 class DataTest(CourtsDBTestCase):
     """Data tests are used to confirm our data set is functional."""
 
+    def test_fulton_county_superior_and_state_courts(self):
+        for court_id, parent, captions in (
+            (
+                "gasuperctfulton",
+                "gasuperct",
+                ("Superior Court of Fulton County", "Fulton County Superior Court"),
+            ),
+            (
+                "gastctfulton",
+                "gastct",
+                ("State Court of Fulton County", "Fulton County State Court"),
+            ),
+        ):
+            (court,) = find_court_by_id(court_id)
+            self.assertEqual(court["parent"], parent)
+            self.assertEqual(court["location"], "Georgia")
+            self.assertEqual(court["type"], "trial")
+            for caption in captions:
+                with self.subTest(caption=caption):
+                    self.assertEqual(find_court(caption, location="Georgia"), [court_id])
+        self.assertEqual(find_court("Georgia Business Court"), ["gabizct"])
+
     def test_utah_business_and_chancery_court(self):
         (court,) = find_court_by_id("utahbizct")
         self.assertEqual(court["system"], "state")
