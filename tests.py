@@ -132,6 +132,31 @@ class DataTest(CourtsDBTestCase):
                     matches = find_court_by_id(reference)
                     self.assertGreater(len(matches), 0, "No court found")
 
+    def test_current_iowa_county_venues(self):
+        """County captions and the two Lee venues have distinct identities."""
+        venues = [
+            court
+            for court in self.courts
+            if court.get("parent") == "iadistct"
+            and court["id"] != "iowadistct"
+        ]
+        self.assertEqual(len(venues), 100)
+        self.assertEqual(
+            find_court("In the Iowa District Court for Polk County"), ["iapolk"]
+        )
+        self.assertEqual(
+            find_court("Iowa District Court for Lee County, North Venue"),
+            ["ialeenorth"],
+        )
+        self.assertEqual(
+            find_court("Iowa District Court for Lee County, South Venue"),
+            ["ialeesouth"],
+        )
+        self.assertFalse(
+            {"ialeenorth", "ialeesouth"}
+            & set(find_court("Iowa District Court for Lee County"))
+        )
+
     def test_all_example(self):
         """Can we extract the correct court id from string and date?"""
 

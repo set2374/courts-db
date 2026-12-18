@@ -70240,5 +70240,2605 @@
         ],
         "system": "federal",
         "type": "appellate"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/adair",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Adair County"
+        ],
+        "id": "iaadair",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Adair County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/adair",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Adair County\\Z",
+            "^Iowa District Court[,]? Adair County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/adams",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Adams County"
+        ],
+        "id": "iaadams",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Adams County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/adams",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Adams County\\Z",
+            "^Iowa District Court[,]? Adams County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/allamakee",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Allamakee County"
+        ],
+        "id": "iaallamakee",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Allamakee County",
+        "notes": "Current county-level venue in Iowa judicial district 1. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/allamakee",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Allamakee County\\Z",
+            "^Iowa District Court[,]? Allamakee County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/appanoose",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Appanoose County"
+        ],
+        "id": "iaappanoose",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Appanoose County",
+        "notes": "Current county-level venue in Iowa judicial district 8. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/appanoose",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Appanoose County\\Z",
+            "^Iowa District Court[,]? Appanoose County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/audubon",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Audubon County"
+        ],
+        "id": "iaaudubon",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Audubon County",
+        "notes": "Current county-level venue in Iowa judicial district 4. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/audubon",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Audubon County\\Z",
+            "^Iowa District Court[,]? Audubon County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-6/district/6/county/benton",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Benton County"
+        ],
+        "id": "iabenton",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Benton County",
+        "notes": "Current county-level venue in Iowa judicial district 6. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-6/district/6/county/benton",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Benton County\\Z",
+            "^Iowa District Court[,]? Benton County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/black-hawk",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Black Hawk County"
+        ],
+        "id": "iablackhawk",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Black Hawk County",
+        "notes": "Current county-level venue in Iowa judicial district 1. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/black-hawk",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Black\\ Hawk County\\Z",
+            "^Iowa District Court[,]? Black\\ Hawk County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/boone",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Boone County"
+        ],
+        "id": "iaboone",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Boone County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/boone",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Boone County\\Z",
+            "^Iowa District Court[,]? Boone County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/bremer",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Bremer County"
+        ],
+        "id": "iabremer",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Bremer County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/bremer",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Bremer County\\Z",
+            "^Iowa District Court[,]? Bremer County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/buchanan",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Buchanan County"
+        ],
+        "id": "iabuchanan",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Buchanan County",
+        "notes": "Current county-level venue in Iowa judicial district 1. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/buchanan",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Buchanan County\\Z",
+            "^Iowa District Court[,]? Buchanan County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/buena-vista",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Buena Vista County"
+        ],
+        "id": "iabuenavista",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Buena Vista County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/buena-vista",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Buena\\ Vista County\\Z",
+            "^Iowa District Court[,]? Buena\\ Vista County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/butler",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Butler County"
+        ],
+        "id": "iabutler",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Butler County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/butler",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Butler County\\Z",
+            "^Iowa District Court[,]? Butler County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/calhoun",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Calhoun County"
+        ],
+        "id": "iacalhoun",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Calhoun County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/calhoun",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Calhoun County\\Z",
+            "^Iowa District Court[,]? Calhoun County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/carroll",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Carroll County"
+        ],
+        "id": "iacarroll",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Carroll County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/carroll",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Carroll County\\Z",
+            "^Iowa District Court[,]? Carroll County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/cass",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Cass County"
+        ],
+        "id": "iacass",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Cass County",
+        "notes": "Current county-level venue in Iowa judicial district 4. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/cass",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Cass County\\Z",
+            "^Iowa District Court[,]? Cass County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-7/district/7/county/cedar",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Cedar County"
+        ],
+        "id": "iacedar",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Cedar County",
+        "notes": "Current county-level venue in Iowa judicial district 7. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-7/district/7/county/cedar",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Cedar County\\Z",
+            "^Iowa District Court[,]? Cedar County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/cerro-gordo",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Cerro Gordo County"
+        ],
+        "id": "iacerrogordo",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Cerro Gordo County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/cerro-gordo",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Cerro\\ Gordo County\\Z",
+            "^Iowa District Court[,]? Cerro\\ Gordo County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/cherokee",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Cherokee County"
+        ],
+        "id": "iacherokee",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Cherokee County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/cherokee",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Cherokee County\\Z",
+            "^Iowa District Court[,]? Cherokee County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/chickasaw",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Chickasaw County"
+        ],
+        "id": "iachickasaw",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Chickasaw County",
+        "notes": "Current county-level venue in Iowa judicial district 1. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/chickasaw",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Chickasaw County\\Z",
+            "^Iowa District Court[,]? Chickasaw County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/clarke",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Clarke County"
+        ],
+        "id": "iaclarke",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Clarke County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/clarke",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Clarke County\\Z",
+            "^Iowa District Court[,]? Clarke County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/clay",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Clay County"
+        ],
+        "id": "iaclay",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Clay County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/clay",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Clay County\\Z",
+            "^Iowa District Court[,]? Clay County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/clayton",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Clayton County"
+        ],
+        "id": "iaclayton",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Clayton County",
+        "notes": "Current county-level venue in Iowa judicial district 1. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/clayton",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Clayton County\\Z",
+            "^Iowa District Court[,]? Clayton County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-7/district/7/county/clinton",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Clinton County"
+        ],
+        "id": "iaclinton",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Clinton County",
+        "notes": "Current county-level venue in Iowa judicial district 7. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-7/district/7/county/clinton",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Clinton County\\Z",
+            "^Iowa District Court[,]? Clinton County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/crawford",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Crawford County"
+        ],
+        "id": "iacrawford",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Crawford County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/crawford",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Crawford County\\Z",
+            "^Iowa District Court[,]? Crawford County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/dallas",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Dallas County"
+        ],
+        "id": "iadallas",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Dallas County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/dallas",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Dallas County\\Z",
+            "^Iowa District Court[,]? Dallas County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/davis",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Davis County"
+        ],
+        "id": "iadavis",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Davis County",
+        "notes": "Current county-level venue in Iowa judicial district 8. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/davis",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Davis County\\Z",
+            "^Iowa District Court[,]? Davis County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/decatur",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Decatur County"
+        ],
+        "id": "iadecatur",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Decatur County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/decatur",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Decatur County\\Z",
+            "^Iowa District Court[,]? Decatur County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/delaware",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Delaware County"
+        ],
+        "id": "iadelaware",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Delaware County",
+        "notes": "Current county-level venue in Iowa judicial district 1. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/delaware",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Delaware County\\Z",
+            "^Iowa District Court[,]? Delaware County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/des-moines",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Des Moines County"
+        ],
+        "id": "iadesmoines",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Des Moines County",
+        "notes": "Current county-level venue in Iowa judicial district 8. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/des-moines",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Des\\ Moines County\\Z",
+            "^Iowa District Court[,]? Des\\ Moines County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/dickinson",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Dickinson County"
+        ],
+        "id": "iadickinson",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Dickinson County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/dickinson",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Dickinson County\\Z",
+            "^Iowa District Court[,]? Dickinson County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/dubuque",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Dubuque County"
+        ],
+        "id": "iadubuque",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Dubuque County",
+        "notes": "Current county-level venue in Iowa judicial district 1. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/dubuque",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Dubuque County\\Z",
+            "^Iowa District Court[,]? Dubuque County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/emmet",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Emmet County"
+        ],
+        "id": "iaemmet",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Emmet County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/emmet",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Emmet County\\Z",
+            "^Iowa District Court[,]? Emmet County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/fayette",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Fayette County"
+        ],
+        "id": "iafayette",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Fayette County",
+        "notes": "Current county-level venue in Iowa judicial district 1. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/fayette",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Fayette County\\Z",
+            "^Iowa District Court[,]? Fayette County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/floyd",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Floyd County"
+        ],
+        "id": "iafloyd",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Floyd County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/floyd",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Floyd County\\Z",
+            "^Iowa District Court[,]? Floyd County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/franklin",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Franklin County"
+        ],
+        "id": "iafranklin",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Franklin County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/franklin",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Franklin County\\Z",
+            "^Iowa District Court[,]? Franklin County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/fremont",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Fremont County"
+        ],
+        "id": "iafremont",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Fremont County",
+        "notes": "Current county-level venue in Iowa judicial district 4. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/fremont",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Fremont County\\Z",
+            "^Iowa District Court[,]? Fremont County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/greene",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Greene County"
+        ],
+        "id": "iagreene",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Greene County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/greene",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Greene County\\Z",
+            "^Iowa District Court[,]? Greene County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/grundy",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Grundy County"
+        ],
+        "id": "iagrundy",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Grundy County",
+        "notes": "Current county-level venue in Iowa judicial district 1. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/grundy",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Grundy County\\Z",
+            "^Iowa District Court[,]? Grundy County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/guthrie",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Guthrie County"
+        ],
+        "id": "iaguthrie",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Guthrie County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/guthrie",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Guthrie County\\Z",
+            "^Iowa District Court[,]? Guthrie County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/hamilton",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Hamilton County"
+        ],
+        "id": "iahamilton",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Hamilton County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/hamilton",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Hamilton County\\Z",
+            "^Iowa District Court[,]? Hamilton County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/hancock",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Hancock County"
+        ],
+        "id": "iahancock",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Hancock County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/hancock",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Hancock County\\Z",
+            "^Iowa District Court[,]? Hancock County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/hardin",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Hardin County"
+        ],
+        "id": "iahardin",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Hardin County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/hardin",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Hardin County\\Z",
+            "^Iowa District Court[,]? Hardin County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/harrison",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Harrison County"
+        ],
+        "id": "iaharrison",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Harrison County",
+        "notes": "Current county-level venue in Iowa judicial district 4. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/harrison",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Harrison County\\Z",
+            "^Iowa District Court[,]? Harrison County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/henry",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Henry County"
+        ],
+        "id": "iahenry",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Henry County",
+        "notes": "Current county-level venue in Iowa judicial district 8. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/henry",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Henry County\\Z",
+            "^Iowa District Court[,]? Henry County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/howard",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Howard County"
+        ],
+        "id": "iahoward",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Howard County",
+        "notes": "Current county-level venue in Iowa judicial district 1. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/howard",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Howard County\\Z",
+            "^Iowa District Court[,]? Howard County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/humboldt",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Humboldt County"
+        ],
+        "id": "iahumboldt",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Humboldt County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/humboldt",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Humboldt County\\Z",
+            "^Iowa District Court[,]? Humboldt County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/ida",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Ida County"
+        ],
+        "id": "iaida",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Ida County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/ida",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Ida County\\Z",
+            "^Iowa District Court[,]? Ida County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-6/district/6/county/iowa",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Iowa County"
+        ],
+        "id": "iaiowa",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Iowa County",
+        "notes": "Current county-level venue in Iowa judicial district 6. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-6/district/6/county/iowa",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Iowa County\\Z",
+            "^Iowa District Court[,]? Iowa County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-7/district/7/county/jackson",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Jackson County"
+        ],
+        "id": "iajackson",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Jackson County",
+        "notes": "Current county-level venue in Iowa judicial district 7. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-7/district/7/county/jackson",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Jackson County\\Z",
+            "^Iowa District Court[,]? Jackson County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/jasper",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Jasper County"
+        ],
+        "id": "iajasper",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Jasper County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/jasper",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Jasper County\\Z",
+            "^Iowa District Court[,]? Jasper County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/jefferson",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Jefferson County"
+        ],
+        "id": "iajefferson",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Jefferson County",
+        "notes": "Current county-level venue in Iowa judicial district 8. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/jefferson",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Jefferson County\\Z",
+            "^Iowa District Court[,]? Jefferson County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-6/district/6/county/johnson",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Johnson County"
+        ],
+        "id": "iajohnson",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Johnson County",
+        "notes": "Current county-level venue in Iowa judicial district 6. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-6/district/6/county/johnson",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Johnson County\\Z",
+            "^Iowa District Court[,]? Johnson County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-6/district/6/county/jones",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Jones County"
+        ],
+        "id": "iajones",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Jones County",
+        "notes": "Current county-level venue in Iowa judicial district 6. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-6/district/6/county/jones",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Jones County\\Z",
+            "^Iowa District Court[,]? Jones County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/keokuk",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Keokuk County"
+        ],
+        "id": "iakeokuk",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Keokuk County",
+        "notes": "Current county-level venue in Iowa judicial district 8. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/keokuk",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Keokuk County\\Z",
+            "^Iowa District Court[,]? Keokuk County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/kossuth",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Kossuth County"
+        ],
+        "id": "iakossuth",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Kossuth County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/kossuth",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Kossuth County\\Z",
+            "^Iowa District Court[,]? Kossuth County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/lee-north",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Lee County, North Venue"
+        ],
+        "id": "ialeenorth",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Lee County, North Venue",
+        "notes": "Current county-level venue in Iowa judicial district 8. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/lee-north",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Lee County[,]? North(?: Venue)?\\Z",
+            "^Iowa District Court for Lee North(?: County)?\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/lee-south",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Lee County, South Venue"
+        ],
+        "id": "ialeesouth",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Lee County, South Venue",
+        "notes": "Current county-level venue in Iowa judicial district 8. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/lee-south",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Lee County[,]? South(?: Venue)?\\Z",
+            "^Iowa District Court for Lee South(?: County)?\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-6/district/6/county/linn",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Linn County"
+        ],
+        "id": "ialinn",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Linn County",
+        "notes": "Current county-level venue in Iowa judicial district 6. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-6/district/6/county/linn",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Linn County\\Z",
+            "^Iowa District Court[,]? Linn County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/louisa",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Louisa County"
+        ],
+        "id": "ialouisa",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Louisa County",
+        "notes": "Current county-level venue in Iowa judicial district 8. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/louisa",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Louisa County\\Z",
+            "^Iowa District Court[,]? Louisa County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/lucas",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Lucas County"
+        ],
+        "id": "ialucas",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Lucas County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/lucas",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Lucas County\\Z",
+            "^Iowa District Court[,]? Lucas County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/lyon",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Lyon County"
+        ],
+        "id": "ialyon",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Lyon County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/lyon",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Lyon County\\Z",
+            "^Iowa District Court[,]? Lyon County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/madison",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Madison County"
+        ],
+        "id": "iamadison",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Madison County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/madison",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Madison County\\Z",
+            "^Iowa District Court[,]? Madison County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/mahaska",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Mahaska County"
+        ],
+        "id": "iamahaska",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Mahaska County",
+        "notes": "Current county-level venue in Iowa judicial district 8. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/mahaska",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Mahaska County\\Z",
+            "^Iowa District Court[,]? Mahaska County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/marion",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Marion County"
+        ],
+        "id": "iamarion",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Marion County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/marion",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Marion County\\Z",
+            "^Iowa District Court[,]? Marion County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/marshall",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Marshall County"
+        ],
+        "id": "iamarshall",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Marshall County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/marshall",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Marshall County\\Z",
+            "^Iowa District Court[,]? Marshall County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/mills",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Mills County"
+        ],
+        "id": "iamills",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Mills County",
+        "notes": "Current county-level venue in Iowa judicial district 4. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/mills",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Mills County\\Z",
+            "^Iowa District Court[,]? Mills County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/mitchell",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Mitchell County"
+        ],
+        "id": "iamitchell",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Mitchell County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/mitchell",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Mitchell County\\Z",
+            "^Iowa District Court[,]? Mitchell County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/monona",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Monona County"
+        ],
+        "id": "iamonona",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Monona County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/monona",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Monona County\\Z",
+            "^Iowa District Court[,]? Monona County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/monroe",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Monroe County"
+        ],
+        "id": "iamonroe",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Monroe County",
+        "notes": "Current county-level venue in Iowa judicial district 8. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/monroe",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Monroe County\\Z",
+            "^Iowa District Court[,]? Monroe County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/montgomery",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Montgomery County"
+        ],
+        "id": "iamontgomery",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Montgomery County",
+        "notes": "Current county-level venue in Iowa judicial district 4. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/montgomery",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Montgomery County\\Z",
+            "^Iowa District Court[,]? Montgomery County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-7/district/7/county/muscatine",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Muscatine County"
+        ],
+        "id": "iamuscatine",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Muscatine County",
+        "notes": "Current county-level venue in Iowa judicial district 7. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-7/district/7/county/muscatine",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Muscatine County\\Z",
+            "^Iowa District Court[,]? Muscatine County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/obrien",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for O'Brien County"
+        ],
+        "id": "iaobrien",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for O'Brien County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/obrien",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for O['’]?Brien County\\Z",
+            "^Iowa District Court[,]? O['’]?Brien County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/osceola",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Osceola County"
+        ],
+        "id": "iaosceola",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Osceola County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/osceola",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Osceola County\\Z",
+            "^Iowa District Court[,]? Osceola County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/page",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Page County"
+        ],
+        "id": "iapage",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Page County",
+        "notes": "Current county-level venue in Iowa judicial district 4. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/page",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Page County\\Z",
+            "^Iowa District Court[,]? Page County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/palo-alto",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Palo Alto County"
+        ],
+        "id": "iapaloalto",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Palo Alto County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/palo-alto",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Palo\\ Alto County\\Z",
+            "^Iowa District Court[,]? Palo\\ Alto County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/plymouth",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Plymouth County"
+        ],
+        "id": "iaplymouth",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Plymouth County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/plymouth",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Plymouth County\\Z",
+            "^Iowa District Court[,]? Plymouth County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/pocahontas",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Pocahontas County"
+        ],
+        "id": "iapocahontas",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Pocahontas County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/pocahontas",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Pocahontas County\\Z",
+            "^Iowa District Court[,]? Pocahontas County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/polk",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Polk County"
+        ],
+        "id": "iapolk",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Polk County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/polk",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Polk County\\Z",
+            "^Iowa District Court[,]? Polk County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/pottawattamie",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Pottawattamie County"
+        ],
+        "id": "iapottawattamie",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Pottawattamie County",
+        "notes": "Current county-level venue in Iowa judicial district 4. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/pottawattamie",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Pottawattamie County\\Z",
+            "^Iowa District Court[,]? Pottawattamie County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/poweshiek",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Poweshiek County"
+        ],
+        "id": "iapoweshiek",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Poweshiek County",
+        "notes": "Current county-level venue in Iowa judicial district 8. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/poweshiek",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Poweshiek County\\Z",
+            "^Iowa District Court[,]? Poweshiek County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/ringgold",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Ringgold County"
+        ],
+        "id": "iaringgold",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Ringgold County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/ringgold",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Ringgold County\\Z",
+            "^Iowa District Court[,]? Ringgold County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/sac",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Sac County"
+        ],
+        "id": "iasac",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Sac County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/sac",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Sac County\\Z",
+            "^Iowa District Court[,]? Sac County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-7/district/7/county/scott",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Scott County"
+        ],
+        "id": "iascott",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Scott County",
+        "notes": "Current county-level venue in Iowa judicial district 7. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-7/district/7/county/scott",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Scott County\\Z",
+            "^Iowa District Court[,]? Scott County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/shelby",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Shelby County"
+        ],
+        "id": "iashelby",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Shelby County",
+        "notes": "Current county-level venue in Iowa judicial district 4. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-4/district/4/county/shelby",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Shelby County\\Z",
+            "^Iowa District Court[,]? Shelby County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/sioux",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Sioux County"
+        ],
+        "id": "iasioux",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Sioux County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/sioux",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Sioux County\\Z",
+            "^Iowa District Court[,]? Sioux County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/story",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Story County"
+        ],
+        "id": "iastory",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Story County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/story",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Story County\\Z",
+            "^Iowa District Court[,]? Story County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-6/district/6/county/tama",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Tama County"
+        ],
+        "id": "iatama",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Tama County",
+        "notes": "Current county-level venue in Iowa judicial district 6. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-6/district/6/county/tama",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Tama County\\Z",
+            "^Iowa District Court[,]? Tama County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/taylor",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Taylor County"
+        ],
+        "id": "iataylor",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Taylor County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/taylor",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Taylor County\\Z",
+            "^Iowa District Court[,]? Taylor County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/union",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Union County"
+        ],
+        "id": "iaunion",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Union County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/union",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Union County\\Z",
+            "^Iowa District Court[,]? Union County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/van-buren",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Van Buren County"
+        ],
+        "id": "iavanburen",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Van Buren County",
+        "notes": "Current county-level venue in Iowa judicial district 8. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/van-buren",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Van\\ Buren County\\Z",
+            "^Iowa District Court[,]? Van\\ Buren County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/wapello",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Wapello County"
+        ],
+        "id": "iawapello",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Wapello County",
+        "notes": "Current county-level venue in Iowa judicial district 8. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/wapello",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Wapello County\\Z",
+            "^Iowa District Court[,]? Wapello County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/warren",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Warren County"
+        ],
+        "id": "iawarren",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Warren County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/warren",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Warren County\\Z",
+            "^Iowa District Court[,]? Warren County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/washington",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Washington County"
+        ],
+        "id": "iawashington",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Washington County",
+        "notes": "Current county-level venue in Iowa judicial district 8. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-8/district/8/county/washington",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Washington County\\Z",
+            "^Iowa District Court[,]? Washington County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/wayne",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Wayne County"
+        ],
+        "id": "iawayne",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Wayne County",
+        "notes": "Current county-level venue in Iowa judicial district 5. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/wayne",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Wayne County\\Z",
+            "^Iowa District Court[,]? Wayne County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/webster",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Webster County"
+        ],
+        "id": "iawebster",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Webster County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/webster",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Webster County\\Z",
+            "^Iowa District Court[,]? Webster County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/winnebago",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Winnebago County"
+        ],
+        "id": "iawinnebago",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Winnebago County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/winnebago",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Winnebago County\\Z",
+            "^Iowa District Court[,]? Winnebago County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/winneshiek",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Winneshiek County"
+        ],
+        "id": "iawinneshiek",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Winneshiek County",
+        "notes": "Current county-level venue in Iowa judicial district 1. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-1/district/1/county/winneshiek",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Winneshiek County\\Z",
+            "^Iowa District Court[,]? Winneshiek County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/woodbury",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Woodbury County"
+        ],
+        "id": "iawoodbury",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Woodbury County",
+        "notes": "Current county-level venue in Iowa judicial district 3. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/woodbury",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Woodbury County\\Z",
+            "^Iowa District Court[,]? Woodbury County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/worth",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Worth County"
+        ],
+        "id": "iaworth",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Worth County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/worth",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Worth County\\Z",
+            "^Iowa District Court[,]? Worth County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
+    },
+    {
+        "case_types": [],
+        "citation_string": "",
+        "court_url": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/wright",
+        "dates": [
+            {
+                "end": null,
+                "start": null
+            }
+        ],
+        "examples": [
+            "Iowa District Court for Wright County"
+        ],
+        "id": "iawright",
+        "level": "gjc",
+        "location": "Iowa",
+        "name": "Iowa District Court for Wright County",
+        "notes": "Current county-level venue in Iowa judicial district 2. Verified directory December 16, 2026. Historical inception not established. https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-2/district/2/county/wright",
+        "parent": "iadistct",
+        "regex": [
+            "^(?:In the )?Iowa District Court (?:in and )?for Wright County\\Z",
+            "^Iowa District Court[,]? Wright County\\Z"
+        ],
+        "system": "state",
+        "type": "trial"
     }
 ]

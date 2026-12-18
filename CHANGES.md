@@ -6,6 +6,8 @@
 
 ## Upcoming Changes
 
+- Register the 100 Iowa county-level district court venues from the judicial directory, including the distinct Lee North and South venues. Preserve the generic Lee court alias.
+
 - Add PR template with AI disclosure section #148
 
 - Fix `type` for 48 federal district courts mislabeled "appellate" #136
